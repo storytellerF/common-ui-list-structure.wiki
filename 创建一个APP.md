@@ -1,5 +1,3 @@
-# 创建一个App
-
 ## build.gradle.kts
 
 只需要导入**com.storyteller_f.version_manager**， 无需手动添加依赖，设置JDK Level，编译参数等信息。
