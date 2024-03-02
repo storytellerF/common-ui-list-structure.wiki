@@ -35,3 +35,23 @@ val requestKey = findNavController().request(R.id.action_FirstFragment_to_testDi
 observeResponse(requestKey, NavigationDialog.Result::class.java) {
 }
 ```
+
+## 使用Action 打开Fragment
+
+借助action 就需要记住对应的navigationId，调用链更加清晰。
+
+```kotlin
+findNavController().request(R.id.action_FirstFragment_to_SecondFragment)
+```
+
+或者使用生成的NavDirections（需要跳转的Fragment 需要带有参数才会生成）。
+
+```kotlin
+findNavController().request(NavigationInvokeFragmentDirections.actionFirstFragmentToSecondFragment())
+```
+
+或者开启了previewFeature
+
+```kotlin
+NavigationInvokeFragmentDirections.actionFirstFragmentToSecondFragment().request()
+```
